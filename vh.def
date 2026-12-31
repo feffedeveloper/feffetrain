@@ -1,0 +1,23 @@
+LIBRARY ViceHook.dll
+EXPORTS
+scriptRegister
+scriptUnregister
+keyboardHandlerRegister
+keyboardHandlerUnregister
+blockGameInput
+blockGameKey
+getPadState
+worldGetAll
+showNotification
+drawText
+drawTextFont
+drawPoly
+drawLine
+logLine
+getMouseState
+audioPlay
+audioError
+scriptWait
+nativeInit
+nativePush64
+nativeCall
